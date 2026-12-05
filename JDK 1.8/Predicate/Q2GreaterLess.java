@@ -1,5 +1,5 @@
 /*WAP to compare value greater than equal 10 and less than equal 100 using predict*/
-
+/*
 import java.util.function.*;
 import java.util.*;
 class Q2GreaterLess
@@ -31,5 +31,18 @@ class Q2GreaterLess
 		{
 			System.out.println("Value is less than of 10 and greater than of 20");
 		}
+	}
+}
+*/
+
+import java.util.function.*;
+import java.util.*;
+class Q2GreaterLess
+{
+	public static void main(String x[])
+	{	
+		System.out.println((((Predicate<Integer>)((Predicate<Integer>)(Integer valFirst)->valFirst>=10)
+							.and(((Predicate<Integer>)(Integer valSecond)->valSecond<=20))).test(12))
+							?"Value is greater than of 10 and less than of 20":"Value is less than of 10 and greater than of 20");
 	}
 }
